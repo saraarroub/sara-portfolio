@@ -14,11 +14,7 @@ dialog{width:min(800px,calc(100% - 28px));max-height:88vh;padding:0;border:1px s
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
 @media(min-width:681px){
-  .project-card.featured{grid-column:1/-1;display:grid;grid-template-columns:1.05fr .95fr}
-  .featured .project-visual{height:100%;min-height:285px;border-bottom:0;border-right:1px solid var(--line);padding:24px 22px 0}
-  .featured .project-info{justify-content:center;padding:30px}
-  .featured .project-visual.podcast img{height:94%;max-height:300px}
-  .featured .project-visual.podcast img:nth-child(2){height:100%;max-height:320px}
+  .project-card.featured{grid-column:auto}
 }
 
 /* Keep large display lettering distinct at every viewport size. */
