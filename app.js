@@ -28,6 +28,15 @@ const projects = [
     link:"https://github.com/saraarroub/Fake_Real_News_Detection"
   },
   {
+    id:"grading", category:"web", kind:"dashboard", title:"Academic Grading Platform",
+    label:"DATABASE / WEB APPLICATION", tags:["Python","Streamlit","Oracle Database","SQL","PL/SQL","Pandas","Plotly"],
+    description:"A role-based platform for managing grades and tracking academic performance through interactive dashboards.",
+    detail:"Students can review grades and performance, teachers can manage course grades, and administrators can oversee records, analytics and the audit trail. The application uses Oracle Database with SQL and PL/SQL.",
+    images:["grading-student","grading-teacher","grading-overview","grading-analytics","grading-audit","grading-login"],
+    alts:["Student dashboard","Teacher dashboard","Administrator system overview","Grade analytics and reports","Grade change audit trail","Role selection and login"],
+    link:"https://github.com/saraarroub/Grading_Platform"
+  },
+  {
     id:"ugc", category:"web", kind:"web", title:"UGC Agency Website",
     label:"WEB DEVELOPMENT", tags:["PHP","MySQL","HTML","CSS","JavaScript"],
     description:"A responsive French-language agency website with a video gallery, case studies and a contact workflow.",
@@ -83,7 +92,7 @@ grid.addEventListener("click",event=>{
   const gallery=p.images.map((name,i)=>'<figure><a href="'+asset(name)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+asset(name)+'" alt="'+p.alts[i]+'"></a><figcaption>'+p.alts[i]+'</figcaption></figure>').join("");
   dialogBody.innerHTML='<div class="eyebrow"><span class="line"></span>'+p.label+'</div>'+
     '<h2 id="dialog-title">'+p.title+'</h2><p>'+p.detail+'</p>'+tags(p.tags)+
-    '<div class="gallery '+(p.kind==='web'||p.kind==='sentiment'?'gallery-wide':'')+'">'+gallery+'</div>'+
+    '<div class="gallery '+(p.kind==='web'||p.kind==='sentiment'||p.kind==='dashboard'?'gallery-wide':'')+'">'+gallery+'</div>'+
     '<a class="button primary" href="'+p.link+'" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>';
   dialog.showModal();
 });

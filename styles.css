@@ -41,3 +41,5 @@ dialog{width:min(800px,calc(100% - 28px));max-height:88vh;padding:0;border:1px s
 .gallery-wide img{height:auto;max-height:520px;object-fit:contain}
 .phone-link{display:block;margin-top:10px;font-weight:650;color:#1b102b}
 .phone-link:hover{text-decoration:underline}
+.project-visual.dashboard img{width:96%;height:92%;object-fit:contain;border-radius:7px}
+.cv-links{display:flex;flex-wrap:wrap;gap:12px 22px}
